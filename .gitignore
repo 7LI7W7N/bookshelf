@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.env
+
+# Your data. Never commit any of it.
+books/
+*.pdf
+*.epub
+*.mobi
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+covers/
+figures/
+.chat/
+titles.json
+
+web/node_modules/
+web/dist/
