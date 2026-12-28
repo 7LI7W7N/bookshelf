@@ -135,3 +135,7 @@ uv run bookshelf.py resume
 ```
 
 Run `uv run bookshelf.py --help` for the full list.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
